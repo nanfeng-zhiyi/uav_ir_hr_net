@@ -1,0 +1,38 @@
+# Data files
+data/raw/
+data/dataset_cache/
+data/cache/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+
+# Keypoint/face landmark files
+shape_predictor_5_face_landmarks.dat
+*.dat
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+results/
+outputs/
+logs/
