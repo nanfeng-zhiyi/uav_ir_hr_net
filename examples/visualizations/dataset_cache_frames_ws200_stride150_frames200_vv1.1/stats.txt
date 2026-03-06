@@ -1,0 +1,3 @@
+total_windows: 2649
+windows_with_hr: 2649
+fraction_with_hr: 1.0

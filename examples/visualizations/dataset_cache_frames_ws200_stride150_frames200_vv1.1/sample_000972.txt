@@ -1,0 +1,11 @@
+index: 972
+hr_label: type=float, value=91.0
+hr_source: type=str, value='gt_HR_csv'
+ir_frames: type=ndarray, len=200
+session: type=str, value='v3'
+subject: type=str, value='p37'
+window_end_idx: type=int, value=500
+window_start_idx: type=int, value=300
+has_waveform: False
+has_timestamps: False
+hr_label: 91.0
